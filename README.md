@@ -6,9 +6,22 @@
   <a href="https://github.com/Harshil0207?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Browse_↗-a855f7?style=for-the-badge&logo=github&logoColor=a855f7&labelColor=0c1122"/></a>
 </p>
 
+<p align="center">
+  <sub>
+    <a href="#work">Work</a> &nbsp;·&nbsp;
+    <a href="#experience">Experience</a> &nbsp;·&nbsp;
+    <a href="#skills">Skills</a> &nbsp;·&nbsp;
+    <a href="#activity">Activity</a> &nbsp;·&nbsp;
+    <a href="#contact">Contact</a>
+  </sub>
+</p>
+
 <br/>
 
+<a name="experience"></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-experience-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/title-experience-light.svg"/><img src="assets/title-experience-dark.svg" width="100%" alt="01 Experience"/></picture>
+
+<p align="center"><sub>Client and team work, delivered with a small group of developers and designers.</sub></p>
 
 <img src="assets/exp-mcg.svg" width="100%" alt="MulticodeGenius — Full-Stack Developer. Team projects I worked on and built: Marova Essence, Luxura Aviation, AIQL KSA, AIQL MoH, ResumeDone, AIQL Website, MCG Portfolio, MulticodeGenius website, Blockpatch, Blockpatch Website."/>
 
@@ -37,19 +50,32 @@ MulticodeGenius projects are client work, so their code is private.
 
 <br/>
 
+<a name="work"></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-featured-projects-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/title-featured-projects-light.svg"/><img src="assets/title-featured-projects-dark.svg" width="100%" alt="02 Featured projects"/></picture>
+
+<p align="center"><sub><b>AI &amp; platforms</b></sub></p>
+
+<p align="center">
+  <a href="https://github.com/Harshil0207/NexaOS"><img src="assets/card-nexaos.svg" width="49%" alt="NexaOS — platform for running AI agents. In progress."/></a>
+  <a href="https://github.com/Harshil0207/Stock-Market-bot"><img src="assets/card-market-bot.svg" width="49%" alt="Market Bot — AI assistant for the Indian stock market. Source code."/></a>
+  <a href="https://fe-omega-three.vercel.app/"><img src="assets/card-tubestudio.svg" width="49%" alt="TubeStudio AI — creator workspace for a YouTube channel and production. Live demo."/></a>
+  <a href="https://slack-mcp-manager.vercel.app/"><img src="assets/card-slack-mcp.svg" width="49%" alt="slack-mcp-manager — connect several Slack workspaces to one account, from a web dashboard or Claude Code. Live demo."/></a>
+</p>
+
+<p align="center"><sub><b>3D &amp; products</b></sub></p>
 
 <p align="center">
   <a href="https://harshil-haunted-portfolio.vercel.app"><img src="assets/card-hollow-manor.svg" width="49%" alt="Hollow Manor — a 3D haunted house you can walk through in the browser. Live demo."/></a>
   <a href="https://raahi-fe-six.vercel.app"><img src="assets/card-raahi.svg" width="49%" alt="Raahi — ride booking with rider and driver apps and live tracking. Live demo."/></a>
   <a href="https://two-eight-fe.vercel.app"><img src="assets/card-two-eight.svg" width="49%" alt="Two Eight Store — full online store. Live demo."/></a>
-  <a href="https://github.com/Harshil0207/NexaOS"><img src="assets/card-nexaos.svg" width="49%" alt="NexaOS — platform for running AI agents. In progress."/></a>
-  <a href="https://github.com/Harshil0207/Stock-Market-bot"><img src="assets/card-market-bot.svg" width="49%" alt="Market Bot — AI assistant for the Indian stock market. Source code."/></a>
   <a href="https://github.com/Harshil0207/Figma-clone"><img src="assets/card-figma-clone.svg" width="49%" alt="Figma Clone — desktop design app. Source code."/></a>
+</p>
+
+<p align="center"><sub><b>Mobile &amp; games</b></sub></p>
+
+<p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.multicodegenius.blockpatch"><img src="assets/card-blockpatch-game.svg" width="49%" alt="Blockpatch — block puzzle game with Classic, Daily, Timed and Custom modes on Android. Play Store."/></a>
   <a href="https://blockpatch.multicodegenius.com/"><img src="assets/card-blockpatch-web.svg" width="49%" alt="Blockpatch Website — official site for the Blockpatch block puzzle game. Live site."/></a>
-  <a href="https://fe-omega-three.vercel.app/"><img src="assets/card-tubestudio.svg" width="49%" alt="TubeStudio AI — creator workspace for a YouTube channel and production. Live demo."/></a>
-  <a href="https://slack-mcp-manager.vercel.app/"><img src="assets/card-slack-mcp.svg" width="49%" alt="slack-mcp-manager — connect several Slack workspaces to one account, from a web dashboard or Claude Code. Live demo."/></a>
 </p>
 
 <details open>
@@ -71,16 +97,25 @@ MulticodeGenius projects are client work, so their code is private.
 
 <br/>
 
+<a name="skills"></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-skills-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/title-skills-light.svg"/><img src="assets/title-skills-dark.svg" width="100%" alt="03 Skills"/></picture>
 
 <img src="assets/skills.svg" width="100%" alt="Skills — Frontend: React, Next.js, TypeScript, JavaScript, Tailwind. Backend: Node.js, Express, MongoDB, MySQL. 3D and desktop: Three.js, React Three Fiber, Blender, Electron. AI: Claude API, OpenAI API, AI agents, Python, PyTorch."/>
 
-<br/><br/>
+<br/>
 
+<a name="activity"></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-github-activity-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/title-github-activity-light.svg"/><img src="assets/title-github-activity-dark.svg" width="100%" alt="04 GitHub activity"/></picture>
 
 <img src="https://raw.githubusercontent.com/Harshil0207/Harshil0207/output/activity.svg" width="100%" alt="GitHub activity: contributions, commits, streaks, repositories, a 3D chart of daily activity for the last 30 days and languages used."/>
 
 <br/>
+
+<a name="contact"></a>
+<p align="center">
+  <a href="https://harshil-gohil-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-harshil--gohil--portfolio-6366f1?style=flat-square&labelColor=0c1122"/></a>
+  <a href="https://x.com/Harshil_2703_"><img src="https://img.shields.io/badge/X-Harshil__2703__-22d3ee?style=flat-square&logo=x&logoColor=22d3ee&labelColor=0c1122"/></a>
+  <a href="https://github.com/Harshil0207"><img src="https://img.shields.io/badge/GitHub-Harshil0207-a855f7?style=flat-square&logo=github&logoColor=a855f7&labelColor=0c1122"/></a>
+</p>
 
 <p align="center"><sub>Thanks for stopping by ✦ Built with care by Harshil Gohil</sub></p>
