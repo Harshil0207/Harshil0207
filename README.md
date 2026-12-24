@@ -10,7 +10,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-experience-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/title-experience-light.svg"/><img src="assets/title-experience-dark.svg" width="100%" alt="01 Experience"/></picture>
 
-<img src="assets/exp-mcg.svg" width="100%" alt="MulticodeGenius — Full-Stack Developer. Team projects I worked on and built: Marova Essence, Luxura Aviation, AIQL KSA, AIQL MoH, ResumeDone, AIQL Website, MCG Portfolio, MulticodeGenius website."/>
+<img src="assets/exp-mcg.svg" width="100%" alt="MulticodeGenius — Full-Stack Developer. Team projects I worked on and built: Marova Essence, Luxura Aviation, AIQL KSA, AIQL MoH, ResumeDone, AIQL Website, MCG Portfolio, MulticodeGenius website, Blockpatch, Blockpatch Website."/>
 
 <img src="assets/exp-ssvl.svg" width="100%" alt="SSVL Technologies — Full-Stack Developer. Solo projects, 100% built by me: HR Management System, Volume Electronics, Grocery Shop, Auric Engineering, Littleland, SmartBite, Fund Spinner, Softys, Tirupati Forged, Move Well, Surgent Studio."/>
 
@@ -46,24 +46,26 @@ MulticodeGenius projects are client work, so their code is private.
   <a href="https://github.com/Harshil0207/NexaOS"><img src="assets/card-nexaos.svg" width="49%" alt="NexaOS — platform for running AI agents. In progress."/></a>
   <a href="https://github.com/Harshil0207/Stock-Market-bot"><img src="assets/card-market-bot.svg" width="49%" alt="Market Bot — AI assistant for the Indian stock market. Source code."/></a>
   <a href="https://github.com/Harshil0207/Figma-clone"><img src="assets/card-figma-clone.svg" width="49%" alt="Figma Clone — desktop design app. Source code."/></a>
+  <a href="https://play.google.com/store/apps/details?id=com.multicodegenius.blockpatch"><img src="assets/card-blockpatch-game.svg" width="49%" alt="Blockpatch — block puzzle game with Classic, Daily, Timed and Custom modes on Android. Play Store."/></a>
+  <a href="https://blockpatch.multicodegenius.com/"><img src="assets/card-blockpatch-web.svg" width="49%" alt="Blockpatch Website — official site for the Blockpatch block puzzle game. Live site."/></a>
+  <a href="https://fe-omega-three.vercel.app/"><img src="assets/card-tubestudio.svg" width="49%" alt="TubeStudio AI — creator workspace for a YouTube channel and production. Live demo."/></a>
+  <a href="https://slack-mcp-manager.vercel.app/"><img src="assets/card-slack-mcp.svg" width="49%" alt="slack-mcp-manager — connect several Slack workspaces to one account, from a web dashboard or Claude Code. Live demo."/></a>
 </p>
 
 <details open>
 <summary><b>More projects</b></summary>
 <br/>
 
-| Project | What it is | Links |
-|---|---|---|
-| LLM from Scratch | A small language model trained from first principles | [Code](https://github.com/Harshil0207/LLM) |
-| Free-Roam 3D World | 3D portfolio with a walkable character and drivable car | [Code](https://github.com/Harshil0207/Personal_portfolio) |
-| Go-Cart | Electronics store with an analytics dashboard | [Code](https://github.com/Harshil0207/Go-Cart-Shopping-Website) |
-| Invoice Billing | Invoices with barcodes and PDF download | [Code](https://github.com/Harshil0207/InvoiceBilling) |
-| Stock Analysis | Stock market dashboard | [Code](https://github.com/Harshil0207/Stock-Analysis-fe) |
-| Evo Gym | Animated gym website | [Live](https://evo-gym-six.vercel.app) · [Code](https://github.com/Harshil0207/Evo-Gym) |
-| Blockpatch (mobile game) | Block puzzle game with Classic, Daily, Timed and Custom modes, on Android | [Play Store](https://play.google.com/store/apps/details?id=com.multicodegenius.blockpatch) |
-| Blockpatch (website) | Static website for the Blockpatch block puzzle game | [Live](https://blockpatch.multicodegenius.com/) |
-| TubeStudio AI | Creator workspace for a YouTube channel and production | [Live](https://fe-omega-three.vercel.app/) |
-| slack-mcp-manager | Connect multiple Slack workspaces to one account and search them from the web dashboard or from Claude Code in the terminal via MCP | [Live](https://slack-mcp-manager.vercel.app/) · [Code](https://github.com/Harshil0207/Slack-MCP-Manager) |
+<p align="center">
+  <a href="https://github.com/Harshil0207/LLM"><img src="assets/more-llm.svg" width="32%" alt="LLM from Scratch — a small language model trained from first principles. Source code."/></a>
+  <a href="https://github.com/Harshil0207/Personal_portfolio"><img src="assets/more-free-roam.svg" width="32%" alt="Free-Roam 3D World — 3D portfolio with a walkable character and drivable car. Source code."/></a>
+  <a href="https://github.com/Harshil0207/Go-Cart-Shopping-Website"><img src="assets/more-go-cart.svg" width="32%" alt="Go-Cart — electronics store with an analytics dashboard. Source code."/></a>
+  <a href="https://github.com/Harshil0207/InvoiceBilling"><img src="assets/more-invoice.svg" width="32%" alt="Invoice Billing — invoices with barcodes and PDF download. Source code."/></a>
+  <a href="https://github.com/Harshil0207/Stock-Analysis-fe"><img src="assets/more-stock-analysis.svg" width="32%" alt="Stock Analysis — stock market dashboard. Source code."/></a>
+  <a href="https://evo-gym-six.vercel.app"><img src="assets/more-evo-gym.svg" width="32%" alt="Evo Gym — animated gym website. Live demo."/></a>
+</p>
+
+<p align="center"><sub>Evo Gym source code: <a href="https://github.com/Harshil0207/Evo-Gym">Evo-Gym</a></sub></p>
 
 </details>
 
