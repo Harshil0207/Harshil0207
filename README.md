@@ -48,7 +48,7 @@ MulticodeGenius projects are client work, so their code is private.
   <a href="https://github.com/Harshil0207/Figma-clone"><img src="assets/card-figma-clone.svg" width="49%" alt="Figma Clone — desktop design app. Source code."/></a>
 </p>
 
-<details>
+<details open>
 <summary><b>More projects</b></summary>
 <br/>
 
@@ -60,6 +60,10 @@ MulticodeGenius projects are client work, so their code is private.
 | Invoice Billing | Invoices with barcodes and PDF download | [Code](https://github.com/Harshil0207/InvoiceBilling) |
 | Stock Analysis | Stock market dashboard | [Code](https://github.com/Harshil0207/Stock-Analysis-fe) |
 | Evo Gym | Animated gym website | [Live](https://evo-gym-six.vercel.app) · [Code](https://github.com/Harshil0207/Evo-Gym) |
+| Blockpatch (mobile game) | Block puzzle game with Classic, Daily, Timed and Custom modes, on Android | [Play Store](https://play.google.com/store/apps/details?id=com.multicodegenius.blockpatch) |
+| Blockpatch (website) | Static website for the Blockpatch block puzzle game | [Live](https://blockpatch.multicodegenius.com/) |
+| TubeStudio AI | Creator workspace for a YouTube channel and production | [Live](https://fe-omega-three.vercel.app/) |
+| slack-mcp-manager | Connect multiple Slack workspaces to one account and search them from the web dashboard or from Claude Code in the terminal via MCP | [Live](https://slack-mcp-manager.vercel.app/) · [Code](https://github.com/Harshil0207/Slack-MCP-Manager) |
 
 </details>
 
